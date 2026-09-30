@@ -1,3 +1,5 @@
+<center>Tech note: can't use "+" in wiki titles => use U+FF0B fullwidth plus ＋</center>
+
 Inspired by [https://qr.ae/pFVrnb this quora post]: 
 Show that the above equation has &ge; 17 integer solutions with $0 < a < b < c < d$ for all $n \ge 14$.
 
