@@ -1,16 +1,16 @@
 Regarding the Collatz conjecture, I have made [this interactive visualization of the (inverse) graph](https://m-f-h.github.io/collatz).
 
-The most efficient way to tackle the conjecture might be to consider the "odd only" Collatz or Syracuse graph, where nodes are the odd numbers, and arrows correspond to the map $$ \hat C (x) = {\rm odd_part}(3\,x+1) = \frac{3\,x+1}{2^\nu}, ~ \nu = {\rm val}_2(3x+1). $$
+The most efficient way to tackle the conjecture might be to consider the "odd only" Collatz or Syracuse graph, where nodes are the odd numbers, and arrows correspond to the map $$\hat C (x) = {\rm odd_part}(3\,x+1) = \frac{3\,x+1}{2^\nu}, ~ \nu = {\rm val}_2(3x+1).$$
 
 The only fixed point is 1. Multiples of 3 are "leaves", they have no incoming arrow. All other odd numbers > 1 have the smallest ancestor
-$$ A(n, 0) = \cases{ (n + 1) \cdot 2/3 - 1 & n = 2 \pmod 3 \\ (n - 1) \cdot 4/3 + 1 & n = 1 \pmod 3 }, $$
-and then all $ A(n, k+1) = M(A(n,k)) := 4 \cdot A(n,k) + 1 ~;~~ k \ge 0 $ as larger ancestors.
-One term out of three in this sequence is a multiple of 3, since $ M(x) \equiv x \pmod 3 $.
+$$A(n, 0) = \cases{ (n + 1) \cdot 2/3 - 1 & n = 2 \pmod 3 \\ (n - 1) \cdot 4/3 + 1 & n = 1 \pmod 3 },$$
+and then all $A(n, k+1) = M(A(n,k)) := 4 \cdot A(n,k) + 1 ~;~~ k \ge 0$ as larger ancestors.
+One term out of three in this sequence is a multiple of 3, since $M(x) \equiv x \pmod 3$.
 
 ## first generation of ancestors
 
 Direct ancestors of 1 are {5, 21, 85, 341, 1365, ...} = [oeis:A2450](https://oeis.org/A2450)(2..oo), with a(n+1) = M(a(n)) := 1 + 4 &times; a(n).
-Every third term (21, 1365, ... = A2450(3k; k &ge 1)) is a multiple of 3 (since $ M(m) \equiv m+1 \pmod 3 $) and therefore a leaf with no ancestors.
+Every third term (21, 1365, ... = A2450(3k; k &ge; 1)) is a multiple of 3 (since $ M(m) \equiv m+1 \pmod 3 $) and therefore a leaf with no ancestors.
 
 ## second generation
 
