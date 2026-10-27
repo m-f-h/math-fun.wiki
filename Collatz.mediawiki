@@ -1,11 +1,10 @@
 Regarding the Collatz conjecture, I have made [https://m-f-h.github.io/collatz this interactive visualization of the (inverse) graph].
 
 Here's a list of some related OEIS sequences: (TODO: make links to OEIS sequences!)
-* The Collatz or 3x+1 maps: [http://oeis.org/A006370 C = A006370 (main/basic)], 
-  [http://oeis.org/A014682 T = A014682 (accelerated: (3x+1)/2)],
-  [http://oeis.org/A075677 R = A075677 (reduced / odd-only]:
-  [http://oeis.org/A265 A265](3x+1) = $(3x+1)/2^m$, $x=2n-1$; [http://oeis.org/A265 A265]=odd part: $m$ as large as possible).
+* The Collatz or 3x+1 maps: [http://oeis.org/A006370 C = A006370 (main/basic)], [http://oeis.org/A014682 T = A014682 (accelerated: (3x+1)/2)], [http://oeis.org/A075677 R = A075677 (reduced / odd-only]: [http://oeis.org/A265 A265](3x+1) = $(3x+1)/2^m$, $x=2n-1$; [http://oeis.org/A265 A265] = odd part: $m$ as large as possible).
+
 * Trajectories: A347270 (for C; rows 1: A153727, 3: A033478, 9: A033479, 15: A033480, 21: A033481, 27: A008884, 33: A008880, 39: A008878, 51: A008883, 57: A008877, 63: A008874, 75: A258056, 79: A258098, 81: A008876, 87: A008879, 95: A008875, 97: A008873, 99: A008882, 1729: A245671).
+
 * Number of steps to reach 1: A006577 (for C),  A006877 & A006878 = A033492-1 (record indices & "values"= #steps), A208981: # steps to reach 2^k.
 * max Obit(n): A056959 (for C; A025586 stops at 1), A006884 & A006885 (record indices & values, stop at 1), A025587 & A295163*3+1 (= indices & values of records of max Orbit(n)/n).
 * odd-only ancestors: [http://oeis.org/A099730 A099730] is a table of all odd numbers, listed in rows which are 4x+1 trajectories whose terms all have the same odd successor.
